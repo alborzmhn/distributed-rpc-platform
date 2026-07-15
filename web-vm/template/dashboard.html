@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard | Distributed System</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">
+        <h2>Dashboard</h2>
+        <p>Assets loaded from File-VM</p>
+      </div>
+
+      <div style="display:flex; gap: 8px;">
+        <a href="/logout" style="text-decoration:none;">
+          <span class="badge" style="background:#ff4d4d; cursor:pointer; color:#071023; font-weight:800;">
+            Logout
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <div class="card card-tight">
+        <div class="card-title">Image 1</div>
+        <img class="thumb" src="/img/1" alt="Image 1">
+      </div>
+
+      <div class="card card-tight">
+        <div class="card-title">Image 2</div>
+        <img class="thumb" src="/img/2" alt="Image 2">
+      </div>
+
+      <div class="card card-tight">
+        <div class="card-title">Image 3</div>
+        <img class="thumb" src="/img/3" alt="Image 3">
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <a class="card card-link" href="/pdf/1" target="_blank" rel="noopener">
+        <div class="file-row">
+          <div class="file-icon">PDF</div>
+          <div class="file-meta">
+            <div class="file-name">Document 1</div>
+            <div class="file-sub">Click to open</div>
+          </div>
+        </div>
+      </a>
+
+      <a class="card card-link" href="/pdf/2" target="_blank" rel="noopener">
+        <div class="file-row">
+          <div class="file-icon">PDF</div>
+          <div class="file-meta">
+            <div class="file-name">Document 2</div>
+            <div class="file-sub">Click to open</div>
+          </div>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</body>
+</html>

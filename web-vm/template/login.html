@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Distributed System</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">
+        <h2>Distributed System</h2>
+      </div>
+    </div>
+
+    <div class="card">
+      <h1 style="margin:0 0 6px 0;">Sign in</h1>
+      <hr class="hr" />
+
+      <form action="/login" method="post">
+        <label class="label" for="username">Username</label>
+        <input class="input" type="text" id="username" name="username" placeholder="Enter username" required />
+
+        <div style="height:12px;"></div>
+
+        <label class="label" for="password">Password</label>
+        <input class="input" type="password" id="password" name="password" placeholder="Enter password" required />
+
+        <div class="actions">
+          <button class="btn" type="submit">Login</button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,224 @@
+:root {
+  --bg: #0b1220;
+  --card: rgba(255,255,255,0.08);
+  --card-border: rgba(255,255,255,0.14);
+  --text: #eaf0ff;
+  --muted: rgba(234,240,255,0.72);
+  --primary: #6ea8fe;
+  --primary-2: #8b5cf6;
+  --danger: #ff6b6b;
+  --shadow: 0 18px 60px rgba(0,0,0,0.45);
+  --radius: 16px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial;
+  color: var(--text);
+
+  background:
+    radial-gradient(1200px 800px at 20% 15%, rgba(139,92,246,0.25), transparent 55%),
+    radial-gradient(1000px 700px at 80% 20%, rgba(110,168,254,0.20), transparent 55%),
+    linear-gradient(180deg, #071023 0%, #050816 100%);
+
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 18px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.brand h1, .brand h2 {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-size: 28px;
+}
+
+.brand p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  backdrop-filter: blur(14px);
+  width: 100%;
+}
+
+.hr {
+  height: 1px;
+  background: rgba(255,255,255,0.12);
+  border: 0;
+  margin: 10px 0;
+}
+
+.label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(10, 16, 32, 0.55);
+  color: var(--text);
+  outline: none;
+}
+
+.btn {
+  appearance: none;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #071023;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 100%);
+  transition: transform .1s ease, filter .2s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn:hover { filter: brightness(1.1); }
+.btn:active { transform: scale(0.98); }
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.14);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.help {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* -------- dashboard grids -------- */
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 980px) {
+  body { overflow: auto; align-items: flex-start; }
+  .grid-3 { grid-template-columns: 1fr; }
+  .grid-2 { grid-template-columns: 1fr; }
+}
+
+/* dashboard cards */
+.card-tight { padding: 14px; }
+
+.card-title {
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  margin-bottom: 10px;
+  opacity: 0.95;
+}
+
+.thumb {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.12);
+  display: block;
+}
+
+/* clickable pdf cards */
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  transition: transform .12s ease, filter .2s ease;
+}
+
+.card-link:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+
+.file-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.file-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  color: #071023;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-2) 100%);
+}
+
+.file-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.file-name { font-weight: 850; }
+
+.file-sub {
+  color: var(--muted);
+  font-size: 13px;
+}
